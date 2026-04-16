@@ -1,0 +1,5 @@
+site_name: openclaw-maintenance
+site_description: Project documentation for openclaw-maintenance
+repo_url: https://github.com/Artem4590/openclaw-maintenance
+nav:
+  - Home: index.md
